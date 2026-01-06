@@ -122,11 +122,7 @@ export const ProductsCollection: CollectionOverride = ({ defaultCollection }) =>
                       return query
                     }
 
-                    return {
-                      variantType: {
-                        in: [],
-                      },
-                    }
+                    return {}
                   },
                 },
               ],
