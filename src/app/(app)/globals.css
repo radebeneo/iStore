@@ -24,8 +24,11 @@
 }
 
 @theme {
-  --font-sans: var(--font-geist-sans), sans-serif;
-  --font-mono: var(--font-geist-mono), sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+  "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+  "Liberation Mono", "Courier New", monospace;
 }
 
 @utility container {
@@ -128,18 +131,36 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-error: var(--error);
+
+  /*BRAND COLORS*/
+  --color-dark-50: rgba(243, 243, 243, 1);
+  --color-dark-60: rgba(237, 236, 238, 1);
+  --color-dark-500: rgba(19, 17, 24, 1);
+  --color-dark-500-5: rgba(19, 17, 24, 0.05);
+
+  --color-white-500: rgba(255, 255, 255, 1);
+  --color-white-500-20: rgba(255, 255, 255, 0.2);
+
+  --color-gray-500: rgba(164, 161, 170, 1);
+  --color-green-500: rgba(60, 209, 57, 1);
 }
 
 @layer base {
   h1,
   h2,
   h3,
-  h4,
+  h4{
+    font-size: 30px;
+    line-height: 43px;
+    font-weight: 400;
+    letter-spacing: 0;
+  },
   h5,
   h6 {
     font-size: auto;
     font-weight: auto;
   }
+  margin: 0
 }
 
 @layer base {
